@@ -1,0 +1,25 @@
+# ── Web Framework ─────────────────────────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+
+# ── Database ──────────────────────────────────────────────────────────────────
+sqlalchemy==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+psycopg2-binary==2.9.10          # for Alembic offline migrations
+
+# ── Validation ────────────────────────────────────────────────────────────────
+pydantic==2.10.1
+pydantic-settings==2.6.1
+email-validator==2.2.0
+
+# ── Security / Cryptography ───────────────────────────────────────────────────
+cryptography==43.0.3             # AES-256-GCM field encryption
+passlib[pbkdf2_sha256]==1.7.4    # PBKDF2-SHA256 password hashing
+python-jose[cryptography]==3.3.0 # JWT (HS256)
+python-multipart==0.0.20         # OAuth2 form parsing
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest==8.3.3
+pytest-asyncio==0.24.0
+httpx==0.28.0                    # async test client for FastAPI
